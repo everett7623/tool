@@ -42,9 +42,9 @@
 
 | 应用名称 | 简介 | 支持协议 | 下载地址 | 推荐应用 |
 |---------|------|----------|----------|----------|
-| **Shadowrocket** | iOS 平台上广受欢迎的代理客户端，支持复杂的规则配置。 | Shadowsocks、V2Ray、Trojan | [购买链接](https://s.y8o.de/xiaohuojian) | ✅ |
-| **Quantumult X** | 功能全面的网络工具，支持多种代理协议和数据分析，适合高级用户。 | Shadowsocks、V2Ray、Trojan | [购买链接](https://s.y8o.de/qx) | ✅ |
-| **Stash** | 支持 Clash 内核的客户端软件，提供规则管理和多协议支持。 | Shadowsocks、V2Ray、Trojan、Clash、Hysteria | [购买链接](https://s.y8o.de/stash) | ✅ |
+| **Shadowrocket** | iOS 平台上广受欢迎的代理客户端，支持复杂的规则配置。 | Shadowsocks、V2Ray、Trojan | [购买链接](https://go.uukk.de/xiaohuojian) | ✅ |
+| **Quantumult X** | 功能全面的网络工具，支持多种代理协议和数据分析，适合高级用户。 | Shadowsocks、V2Ray、Trojan | [购买链接](https://go.uukk.de/qx) | ✅ |
+| **Stash** | 支持 Clash 内核的客户端软件，提供规则管理和多协议支持。 | Shadowsocks、V2Ray、Trojan、Clash、Hysteria | [购买链接](https://go.uukk.de/stash) | ✅ |
 | **Karing** | 基于 sing-box 开发的简单而强大的代理工具，兼容多种协议和订阅链接。 | Shadowsocks、ShadowsocksR、VMess、VLESS、Trojan、TUIC、Socks、HTTP、Hysteria、Hysteria2、WireGuard | [GitHub Releases](https://github.com/KaringX/karing/releases) | ✅ |
 | **Hiddify** | 基于 sing-box 的多平台自动代理客户端，支持多种协议，界面友好。 | VLESS、VMess、Trojan、Shadowsocks、Reality、V2Ray、Hysteria2、TUIC、SSH、ShadowTLS | [App Store](https://apps.apple.com/us/app/hiddify-proxy-vpn/id6596777532) | ✅ |
 
