@@ -68,8 +68,8 @@
 | **来发信**       | 邮件营销与分发工具                    | [点击直达](https://go.uukk.de/laifaxin) |
 | **SMSMAN**    | 全球手机号接码平台                    | [点击直达](https://go.uukk.de/smsman)   |
 | **英国电话卡**     | 优质海外实体/保号手机卡                 | [点击直达](https://go.uukk.de/freesim)  |
-| **Iproyal**   | 高质量住宅 IP 代理                  | [点击直达](https://go.uukk.de/ip)       |
-| **Hubstudio** | 跨境指纹浏览器（邀请码: **Wnyjc89b**）   | [点击直达](http://suo.im/cu6NY)         |
+| **Iproyal**   | 高质量住宅 IP 代理                  | [点击直达](https://go.uukk.de/iproyal)       |
+| **Hubstudio** | 跨境指纹浏览器（邀请码: **Wnyjc89b**）   | [点击直达](https://go.uukk.de/hubstudio)         |
 | **Bybit**     | 美元虚拟卡、实体卡及虚拟币交易              | [点击直达](https://go.uukk.de/bybit)    |
 | **Bitget**    | 美元虚拟卡、实体卡及虚拟币交易              | [点击直达](https://go.uukk.de/bitget)   |
 
