@@ -56,7 +56,7 @@
 ### 域名注册
 
 * **Namesilo**：[官方注册入口](https://go.uukk.de/namesilo)
-* **Spaceship**：[官方注册入口](https://www.spaceship.com/)
+* **Spaceship**：[官方注册入口](https://go.uukk.de/spaceship)
 
 ---
 
