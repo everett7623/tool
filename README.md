@@ -4,10 +4,21 @@
 
 | 机场名称     | 核心特点                   | 直达链接                             |
 | -------- | ---------------------- | -------------------------------- |
-| **MESL** | 一线顶级专线，极度低调，多国家节点覆盖    | [前往官网](https://go.uukk.de/mesl)  |
-| **魔戒**   | 流量计费（不限时），高性价比，含冷门国家节点 | [前往官网](https://go.uukk.de/mojie) |
+| **COCODUCK** | 本期重点推荐 | [前往官网](https://go.uukk.de/cocoduck) |
+| **肯の机** | 本期重点推荐 | [前往官网](https://go.uukk.de/kendeji) |
+| **奶昔** | 本期重点推荐 | [前往官网](https://go.uukk.de/naiixi) |
+| **喵喵网络** | 本期重点推荐 | [前往官网](https://go.uukk.de/miaomiaoyun) |
+| **MESL** | 一线顶级专线，极度低调，多国家节点覆盖 | [前往官网](https://go.uukk.de/mesl) |
+| **网际快车** | 本期重点推荐 | [前往官网](https://go.uukk.de/wjkc) |
+| **TAG** | 本期重点推荐 | [前往官网](https://go.uukk.de/tag) |
+| **ImmTelecom** | 本期重点推荐 | [前往官网](https://go.uukk.de/immtele) |
+| **WgetCloud** | 本期重点推荐 | [前往官网](https://go.uukk.de/wgetcloud) |
+| **FlowerCloud** | 本期重点推荐 | [前往官网](https://go.uukk.de/flowercloud) |
+| **魔戒** | 流量计费（不限时），高性价比，含冷门国家节点 | [前往官网](https://go.uukk.de/mojie) |
 
-**[更多机场推荐](https://vpsknow.com/airport-recommendations)**
+**[更多机场推荐](https://vpsknow.com/airport-recommendations)** · [机场清单 GitHub 仓库](https://github.com/everett7623/airport-recommendations-2026) · [VPS 清单 GitHub 仓库](https://github.com/everett7623/vps-recommendations-2026)
+
+> 更新于 2026-12-13，重点名单与 VPSKnow 本期主推同步；套餐与价格以各官网最新页面为准。
 
 ---
 
@@ -52,11 +63,19 @@
 | **Bytevirt**    | 包含多种冷门地区节点        | [点击直达](https://go.uukk.de/bytevirt)  |
 | **Wap.cc**      | 包含多种冷门地区节点        | [点击直达](https://go.uukk.de/wapac)     |
 | **Casbay**      | 优质海外云服务器商家        | [点击直达](https://go.uukk.de/casbay)    |
+| **LightLayer** | 本期精选推荐 | [点击直达](https://go.uukk.de/lightlayer) |
+| **VMRack** | 本期精选推荐 | [点击直达](https://go.uukk.de/vmrack) |
+| **干杯CLOUD** | 本期精选推荐 | [点击直达](https://go.uukk.de/ganbei) |
+| **华纳云** | 本期精选推荐 | [点击直达](https://go.uukk.de/hncloud) |
+| **Evoxt** | 本期精选推荐 | [点击直达](https://go.uukk.de/evoxt) |
 
 ### 域名注册
 
 * **Namesilo**：[官方注册入口](https://go.uukk.de/namesilo)
 * **Spaceship**：[官方注册入口](https://go.uukk.de/spaceship)
+* **Namecheap**：[官方注册入口](https://go.uukk.de/namecheap)
+* **Porkbun**：[官方注册入口](https://go.uukk.de/porkbun)
+* **Dynadot**：[官方注册入口](https://go.uukk.de/dynadot)
 
 ---
 
@@ -80,8 +99,7 @@
 ### 安卓端 (Android)
 
 * **个人版官方源**：[WhatsApp 官网](https://www.whatsapp.com/android/)
-* **个人版备用源**：[APKPure 镜像](https://apkpure.com/whatsapp-android/com.whatsapp)
-* **商业版 (Business)**：[Softonic 镜像](https://whatsapp-business.en.softonic.com/android) | [Uptodown 镜像](https://whatsapp-business.en.uptodown.com/android/download)
+* **商业版 (Business) 官方源**：[WhatsApp Business 官网](https://www.whatsapp.com/business/)
 
 ### 桌面端 (Windows / Web)
 
@@ -90,4 +108,4 @@
 ### 苹果端 (iOS)
 
 * **下载说明**：需切换至美区 App Store 进行下载。
-* **资源辅助**：[美区 ID 注册教程](https://seedloc.com/1786.html) | [成品美区 ID 购买（不建议）](https://go.uukk.de/usid)
+* **资源辅助**：[美区 ID 注册教程](https://seedloc.com/archives/Register-and-Recharge-US-AppleID) | [成品美区 ID 购买（不建议）](https://go.uukk.de/usid)
