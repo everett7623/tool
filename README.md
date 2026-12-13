@@ -7,7 +7,7 @@
 | **COCODUCK** | 本期重点推荐 | [前往官网](https://go.uukk.de/cocoduck) |
 | **肯の机** | 本期重点推荐 | [前往官网](https://go.uukk.de/kendeji) |
 | **奶昔** | 本期重点推荐 | [前往官网](https://go.uukk.de/naiixi) |
-| **喵喵网络** | 本期重点推荐 | [前往官网](https://go.uukk.de/miaomiaoyun) |
+| **喵喵网络** | 本期重点推荐 | [前往官网](https://go.uukk.de/vpnmiao) |
 | **MESL** | 一线顶级专线，极度低调，多国家节点覆盖 | [前往官网](https://go.uukk.de/mesl) |
 | **网际快车** | 本期重点推荐 | [前往官网](https://go.uukk.de/wjkc) |
 | **TAG** | 本期重点推荐 | [前往官网](https://go.uukk.de/tag) |
